@@ -1,5 +1,5 @@
 
-Feel free to add to these categories or file issues for specific issues.
+Feel free to add to these categories or file issues for specific games.
 
 ## Games with no issues
 
