@@ -8,7 +8,7 @@ F-Zero, Super Mario World, Gradius III, Contra III, Final Fight, Demon's Crest, 
 ## Issues
 
 * Freezes/black screen: Fatal Fury 2, Harvest Moon, Lost Vikings, Super Mario All Stars, Yoshie's Cookie, Chrono Trigger, Earthworm Jim 2
-* Glitches/bugs: Breath of Fire, Legend of Zelda, Mortal Combat II
+* Glitches/bugs: Breath of Fire, Legend of Zelda, Mortal Combat II, Donkey Kong Country 2
 * Copyright messages: Super Metroid, Donkey Kong Country, Earthbound
 
 Currently no special chip is implmented, so [games requiring these chips](https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips) will not work.
