@@ -1,11 +1,47 @@
+## Game Compatibility
 
 Feel free to add to these categories or file issues for specific games.
 
-## Games with no issues
+| Game Title                            |   Status    |
+|---------------------------------------|:-----------:|
+| Act Raiser                            |  Working ✅  |
+| Biker Mice from Mars                  |  Working ✅  |
+| Breath of Fire                        |  Glitches ❌ |
+| Chrono Trigger                        |  Working ✅  |
+| Contra III                            |  Working ✅  |
+| Demon's Crest                         |  Working ✅  |
+| Donkey Kong Country                   |  Working ✅  |
+| Donkey Kong Country 2                 |  Working ✅  |
+| Earthworm Jim 2                       |  Working ✅  |
+| Earthbound                            |  Working ✅  |
+| EVO Search for Eden                   |  Working ✅  |
+| Fatal Fury 2                          |  Working ✅  |
+| Final Fight                           |  Working ✅  |
+| F-Zero                                |  Working ✅  |
+| Gradius III                           |  Working ✅  |
+| Harvest Moon                          |  Working ✅  |
+| Legend of the Mystical Ninja          |  Working ✅  |
+| Lost Vikings                          |  Working ✅  |
+| Mega Man X                            |  Working ✅  |
+| Mortal Combat II                      |  Working ✅  |
+| NBA Jam                               |  Working ✅  |
+| R-Type                                |  Working ✅  |
+| Street Fighter II The New Challengers |  Working ✅  |
+| Street Fighter II Turbo               |  Working ✅  |
+| Super Castlevania IV                  |  Working ✅  |
+| Super Ghouls'n Ghosts                 |  Working ✅  |
+| Super Mario All Stars                 |  Working ✅  |
+| Super Mario World                     |  Working ✅  |
+| Super Punchout                        |  Working ✅  |
+| TMNT                                  |  Working ✅  |
+| Tetris & Dr. Mario                    |  Working ✅  |
+| Tetris Attack                         |  Working ✅  |
+| Tetris Battle Gaiden                  |  Working ✅  |
+| Top Gear 2                            |  Working ✅  |
+| UN Squadron                           |  Working ✅  |
+| Yoshi's Cookie                        |  Working ✅  |
+| Zombie Ate My Neighbors               |  Working ✅  |
 
-F-Zero, Super Mario World, Gradius III, Contra III, Final Fight, Demon's Crest, Street Fighter II Turbo, R-Type, Super Castlevania IV, NBA Jam, Super Ghouls'n Ghosts, Super Punchout, TMNT, Tetris & Dr. Mario, Tetris Attack, Top Gear 2, UN Squadron, Zombie Ate My Neighbors, Mega Man X, Legend of the Mystical Ninja, Act Raiser, EVO Search for Eden, Fatal Fury 2, Harvest Moon, Chrono Trigger, Mortal Combat II, Donkey Kong Country, Earthbound, Donkey Kong Country 2, Lost Vikings, Super Mario All Stars, Yoshie's Cookie, Earthworm Jim 2
-
-## Games not working
-* Glitches: Breath of Fire
+## Observation
 * SA-1 and Super FX (GSU) expansion chips are not supported. So [games requiring these chips](https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips) will not work.
 
