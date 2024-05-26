@@ -37,6 +37,7 @@ Feel free to add to these categories or file issues for specific games.
 | Tetris & Dr. Mario                    |  Working ✅  |
 | Tetris Attack                         |  Working ✅  |
 | Tetris Battle Gaiden                  |  Working ✅  |
+| Top Gear                              |  Glitches ❌ |
 | Top Gear 2                            |  Working ✅  |
 | UN Squadron                           |  Working ✅  |
 | Yoshi's Cookie                        |  Working ✅  |
